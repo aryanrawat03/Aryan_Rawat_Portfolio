@@ -176,7 +176,7 @@ export default function Experience({ tier, reducedMotion, name }) {
       <AdaptiveDpr pixelated />
       <PerformanceMonitor />
       <CameraRig reducedMotion={reducedMotion} />
-      <fog attach="fog" args={['#0a0810', 24, 82]} />
+      <fog attach="fog" args={['#11121a', 24, 82]} />
       <ambientLight intensity={0.44} color="#ffc4a0" />
       <hemisphereLight args={['#ffb578', '#281322', 0.72]} />
       <directionalLight position={[4, 8, 2]} intensity={3.5} color="#ffb05c" />
