@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#05070f"/>
+  <circle cx="1020" cy="120" r="220" fill="#4f8ef7" opacity=".12"/>
+  <text x="90" y="280" fill="#e8edf8" font-family="Arial,sans-serif" font-size="112" font-weight="700">ARYAN RAWAT</text>
+  <text x="96" y="360" fill="#3de8a0" font-family="Arial,sans-serif" font-size="38">Full Stack Developer (MERN)</text>
+  <text x="96" y="430" fill="#8896b4" font-family="Arial,sans-serif" font-size="28">React · AWS · RAG · AI-powered web apps</text>
+</svg>
